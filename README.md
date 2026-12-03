@@ -2,6 +2,12 @@
 
 Este repositório contém o firmware 2.4, o middleware Python USB/BLE, os testes automatizados e o firmware legado do PITACO.
 
+## Extensão PITACO 3.0
+
+Este repositório integra o portfólio PITACO 3.0, baseado no ecossistema [UDESC-LARVA](https://github.com/UDESC-LARVA). A contribuição inclui aquisição óptica RED/IR, contato, G1, telemetria JSONL e monitor de bancada. A Unity consome USB/serial diretamente; o Python/BLE é auxiliar. SpO₂ é DEMO, não calibrada, sem uso clínico.
+
+[Portal e RFC](https://github.com/PHV00/RFC-IBlueIt-Pitaco3.0-Multimodal) · [Arquitetura integrada](https://github.com/PHV00/RFC-IBlueIt-Pitaco3.0-Multimodal/blob/main/docs/ARQUITETURA.md) · [Observabilidade](https://github.com/PHV00/RFC-IBlueIt-Pitaco3.0-Multimodal/blob/main/docs/OBSERVABILIDADE.md) · [Análise estática](docs/STATIC_ANALYSIS.md) · [Actions](https://github.com/PHV00/PITACO-V3.0-FRIMEWARE/actions).
+
 ## Organização atual
 
 ```text
@@ -79,3 +85,7 @@ A CI cobre host e compilação Arduino; a verificação física no ESP32-C3 cont
 ## Desenvolvimento e preservação de versões
 
 Não alterar parâmetros de G1, correntes de LED, taxa de aquisição, médias móveis ou algoritmos de oximetria como efeito colateral de refatorações de pastas. Os PRs experimentais BLE compacto e Unity Combo devem ser adaptados ao layout atual em branches específicas.
+
+## Licenciamento
+
+[MIT](LICENSE) limitada às contribuições autorais licenciáveis. Direitos do LARVA e licenças do driver SparkFun e demais terceiros permanecem preservados. Não há relicenciamento de código herdado.
